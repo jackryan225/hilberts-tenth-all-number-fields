@@ -11,3 +11,7 @@ rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
 
 [[lean_lib]]
 name = "AllFieldsH10"
+
+[[lean_lib]]
+name = "OAI"
+srcDir = "../../openai-math-0a7d702b/lean"
